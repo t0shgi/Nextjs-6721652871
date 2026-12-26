@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+/* ตั้ง Noto Sans Thai เป็นฟอนต์หลัก (ไม่มี font-family ใน body เพื่อไม่ให้ทับ) */
+@theme inline {
+  --font-sans: var(--font-noto-sans-thai);
+  --font-mono: var(--font-geist-mono);
+}
